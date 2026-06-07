@@ -54,3 +54,6 @@ pip install -r requirements.txt
 ```bash
 streamlit run app.py
 ```
+
+4. Link da aplicação:
+https://previsao-notas.streamlit.app/
