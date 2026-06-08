@@ -326,10 +326,8 @@ A aplicação será aberta automaticamente no navegador.
 
 # 🔗 Link do App Publicado
 
-Substitua pelo endereço da sua aplicação:
-
 ```text
-https://seu-app.streamlit.app
+https://previsao-notas.streamlit.app/
 ```
 
 ---
